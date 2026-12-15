@@ -11,7 +11,7 @@ namespace APIVerve.API.Dividends
     public class DividendsQueryOptions
     {
         /// <summary>
-        /// Stock ticker symbol (e.g. AAPL, MSFT, KO)
+        /// Stock ticker symbol (e.g. AAPL, MSFT, KO). A cashtag ($AAPL), exchange prefix (NASDAQ:AAPL) or .US suffix (AAPL.US) is accepted.
         /// </summary>
         [JsonProperty("ticker")]
         public string Ticker { get; set; }

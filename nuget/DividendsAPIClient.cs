@@ -67,7 +67,7 @@ namespace APIVerve.API.Dividends
         /// <summary>Validation rules for parameters</summary>
         private static readonly Dictionary<string, ValidationRule> _validationRules = new Dictionary<string, ValidationRule>
         {
-            { "ticker", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 6 } },
+            { "ticker", new ValidationRule { Type = "string", Required = true, MinLength = 1, MaxLength = 20 } },
             { "period", new ValidationRule { Type = "string", Required = false } },
             { "limit", new ValidationRule { Type = "integer", Required = false, Min = 1, Max = 25 } },
             { "metrics", new ValidationRule { Type = "boolean", Required = false } }
