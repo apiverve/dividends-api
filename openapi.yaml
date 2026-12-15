@@ -34,7 +34,9 @@ paths:
           schema:
             type: string
           required: true
-          description: Stock ticker symbol (e.g. AAPL, MSFT, KO)
+          description: >-
+            Stock ticker symbol (e.g. AAPL, MSFT, KO). A cashtag ($AAPL),
+            exchange prefix (NASDAQ:AAPL) or .US suffix (AAPL.US) is accepted.
           example: AAPL
         - name: period
           in: query
